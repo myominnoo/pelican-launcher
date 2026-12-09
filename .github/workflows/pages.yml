@@ -27,8 +27,8 @@ jobs:
   build:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
       - name: Install the web build tools
         run: |
           rustup target add wasm32-unknown-unknown
@@ -41,7 +41,7 @@ jobs:
           mkdir -p dist/site/app
           cp -R website/. dist/site/
           cp -R dist/web/. dist/site/app/
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist/site
 
@@ -54,4 +54,4 @@ jobs:
     steps:
       - name: Publish GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,4 @@
+Pelican Launcher app icon (every file in this directory)
+
+The engraved pelican artwork belongs to the Pelican Suite (myominnoo). It is not covered by the
+launcher code's MIT or Apache-2.0 license.

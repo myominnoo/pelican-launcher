@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Pelican Launcher
+GenericName=App Launcher
+Comment=Install, update and launch the Pelican App Suite
+Exec=artcraft-launcher
+TryExec=artcraft-launcher
+Icon=io.github.myominnoo.pelican-launcher
+Terminal=false
+StartupNotify=true
+StartupWMClass=io.github.myominnoo.pelican-launcher
+Categories=Utility;PackageManager;
+Keywords=artcraft;craft;launcher;installer;updater;photocraft;filmcraft;apps;

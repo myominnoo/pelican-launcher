@@ -1,0 +1,30 @@
+[2026-12-05T01:13:34Z INFO  artcraft_launcher] Pelican Launcher 0.20.7, log file /Users/myominnoo/Library/Application Support/Pelican Launcher/logs/artcraft-launcher.log
+[2026-12-05T01:13:34Z WARN  artcraft_launcher_native::hosted_catalog] hosted catalog unavailable: catalog resources must use the pinned HTTPS website; trying verified cache, then bundled catalog
+[2026-12-05T01:13:34Z INFO  artcraft_launcher_native::backend] signed release catalog unavailable (try 1): catalog resources must use the pinned HTTPS website
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<Prepare>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<Prepare>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<Prepare>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<Prepare>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<Prepare>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<SendRequest>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<RecvResponse>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<SendRequest>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<RecvResponse>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<SendRequest>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<RecvResponse>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<SendRequest>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<RecvResponse>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<SendRequest>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<RecvResponse>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<RecvBody>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<Cleanup>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<Prepare>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<SendRequest>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<RecvResponse>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<RecvBody>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<Cleanup>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<RecvBody>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<Cleanup>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<RecvBody>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<RecvBody>
+[2026-12-05T01:13:34Z DEBUG ureq_proto::client] Call<RecvBody>

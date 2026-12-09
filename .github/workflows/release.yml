@@ -1,0 +1,16 @@
+name: Desktop release (setup required)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  setup-required:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Explain the remaining release setup
+        run: |
+          echo "::error::Desktop releases are intentionally disabled until Pelican-owned signing identities and package metadata are configured. See the release section in README.md."
+          exit 1

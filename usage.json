@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "work_ms": 287596,
+  "input_tokens": 817526,
+  "output_tokens": 3486,
+  "cost_usd": 0.0,
+  "api_billed_usd": 0.0,
+  "priced": false
+}

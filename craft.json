@@ -1,0 +1,51 @@
+{
+  "version": 5,
+  "name": "pelican-launcher",
+  "request": "files are store in a temp. /Users/myominnoo/Downloads/Temp build app, git status, check and commit.",
+  "target": {
+    "kind": "none"
+  },
+  "stack": "Rust + egui (eframe)",
+  "status": "ready",
+  "note": "Ready: you called it done. Everything so far is kept; a new message carries on from here.",
+  "created_ms": 1796414827699,
+  "updated_ms": 1796433209257,
+  "checks": [
+    {
+      "round": 1,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "`cargo build --quiet` passed.",
+      "artifacts": [],
+      "at_ms": 1796414974662
+    },
+    {
+      "round": 1,
+      "check": "own-tests",
+      "passed": true,
+      "similarity": null,
+      "note": "`cargo test --quiet` passed.",
+      "artifacts": [],
+      "at_ms": 1796414989257
+    }
+  ],
+  "agent_session": "01a242ae-d838-75a2-9246-76037060411f",
+  "agent_session_by": "codex",
+  "agent_session_deep": true,
+  "capture_deep": true,
+  "allowed_actions": [],
+  "last_reply": "I’ll re-open the current app, inspect what’s already there, then rebuild and run the required `rebuild_check`, fixing anything it catches.\nThe first re-check found that the expected `app/` folder is missing, while the workspace itself is an uncommitted import. I’m tracing the project’s existing build record and temporary app source now so I can restore the intended app without disturbing the repository files.\nNo app source changed because the requested temporary folder is still missing. The existing app rebuilt successfully, and `rebuild_check` passed the build and tests.",
+  "asset_budget_usd": 5.0,
+  "generate_assets": false,
+  "app_in_root": true,
+  "start_files": [
+    ".DS_Store",
+    ".cargo",
+    ".coderabbit.yaml",
+    ".git",
+    ".gitattributes",
+    ".github",
+    ".gitignore"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "revision": 7,
+  "brief": {
+    "question": "Remove the Fonts feature, its app-level assets, and the Apps/Fonts toggle so the launcher shows apps only; rebuild and verify with rebuild_check.",
+    "purpose": "Simplify the launcher to the user's owned app catalog only.",
+    "targets": [
+      "/Users/myominnoo/Documents/GitHub/pelican-launcher"
+    ],
+    "constraints": [
+      "Change the existing Rust app in this repository.",
+      "Preserve typography assets required to render the UI unless they are specific to the removed Fonts catalog.",
+      "Do not touch unrelated existing files."
+    ],
+    "done_when": "The Fonts catalog/page and its preview assets are gone, the UI shows apps directly without an Apps/Fonts toggle, the project builds, and rebuild_check passes."
+  },
+  "plan": [
+    {
+      "title": "Inspect the Fonts feature and its dependencies",
+      "status": "doing",
+      "why": "Identify the complete removable surface without breaking UI typography."
+    },
+    {
+      "title": "Remove Fonts UI, state, dependencies, and feature assets",
+      "status": "todo"
+    },
+    {
+      "title": "Build and fix compiler or test errors",
+      "status": "todo"
+    },
+    {
+      "title": "Run rebuild_check and record the handoff",
+      "status": "todo"
+    }
+  ],
+  "hypotheses": [],
+  "findings": [
+    {
+      "id": "fnd_1",
+      "statement": "The complete Downloads scan contains no folder named 'Temp build app', so there was no temporary source available to merge during this re-check.",
+      "evidence_ids": [
+        "ev_319d56a43ee8e754f6951057961a39c2ec911d02be2b10f6da8e502ef589d7ee"
+      ],
+      "confidence": "observed"
+    }
+  ],
+  "handoff": "Re-check complete. The requested Downloads/Temp build app source does not exist (complete Downloads scan evidence ev_319d56a43ee8e754f6951057961a39c2ec911d02be2b10f6da8e502ef589d7ee), so no source change was possible. The repository-root Rust app built successfully with cargo build --quiet, and the final rebuild_check passed both cargo build and cargo test. Do not claim a temporary source integration or commit.",
+  "updated": "2026-12-04T20:12:08Z"
+}

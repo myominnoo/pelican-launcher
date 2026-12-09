@@ -1,0 +1,117 @@
+{
+  "id": "ev_39170d54ef713cba694012e9f8f846bad1568ee3637066202e9a7be64d190e48",
+  "subject": {
+    "kind": "folder",
+    "name": "Downloads"
+  },
+  "operation": "app_folder_explain",
+  "params": {
+    "max_depth": 2,
+    "max_entries": 500,
+    "path": "/Users/myominnoo/Downloads"
+  },
+  "result": {
+    "bundle": null,
+    "candidates": [
+      {
+        "markers": [
+          {
+            "count": 3,
+            "marker": "program",
+            "means": "a program in a machine's own code",
+            "paths": [
+              "Archives/epidatamanager.4.7.0.darwin/epidatamanager",
+              "Archives/epidataentryclient.4.7.0.darwin/epidataentryclient",
+              "Archives/epidataanalysis.3.3.0.darwin/epidataanalysis"
+            ],
+            "weight": "weak"
+          }
+        ],
+        "next": [
+          {
+            "args": {
+              "path": "/Users/myominnoo/Downloads/Archives/epidatamanager.4.7.0.darwin/epidatamanager"
+            },
+            "tool": "core_target_triage",
+            "why": "what the program is and what it does"
+          },
+          {
+            "args": {
+              "path": "/Users/myominnoo/Downloads/Archives/epidatamanager.4.7.0.darwin/epidatamanager"
+            },
+            "tool": "native_rust_binary_show",
+            "why": "whether it was written in Rust"
+          }
+        ],
+        "runtime": "native",
+        "score": 1,
+        "secondary": false,
+        "strength": "weak",
+        "title": "Native code (no bigger runtime recognised for this)"
+      }
+    ],
+    "folder": "/Users/myominnoo/Downloads",
+    "game": null,
+    "next_steps": [
+      {
+        "args": {
+          "path": "/Users/myominnoo/Downloads/Archives/epidatamanager.4.7.0.darwin/epidatamanager"
+        },
+        "tool": "core_target_triage",
+        "why": "what the program is and what it does"
+      },
+      {
+        "args": {
+          "path": "/Users/myominnoo/Downloads/Archives/epidatamanager.4.7.0.darwin/epidatamanager"
+        },
+        "tool": "native_rust_binary_show",
+        "why": "whether it was written in Rust"
+      }
+    ],
+    "walk": {
+      "bytes_read": 41961368,
+      "capped": true,
+      "entries": 114,
+      "files_looked_inside": 3,
+      "folders": 46,
+      "folders_not_walked": [],
+      "links_not_followed": 0,
+      "max_depth": 2,
+      "max_entries": 500
+    }
+  },
+  "summary": "Downloads: its programs are native code; no bigger runtime was recognised.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "presence_not_proof",
+      "message": "A file being in the folder doesn't prove the app runs it: it may be unused, left over from an update, or there for another reason. Nothing was started, so these are inferences."
+    },
+    {
+      "code": "small_reads_only",
+      "message": "Only names, the ends of some files and the start of the main programs were read. The app's contents weren't unpacked or analysed; next_steps says what to run for that."
+    },
+    {
+      "code": "walk_capped",
+      "message": "max_entries (500) or max_depth (2) stopped the walk, so what's further in wasn't seen. Raise them to see more."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 114
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "/Users/myominnoo/Downloads"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,90 @@
+# Pelican Launcher catalog: the Pelican Suite, compiled into the launcher.
+# Same schema as the upstream launcher's signed website catalog (storytold/craft-launcher).
+# Release data is not stored here: the launcher reads each app's releases from GitHub.
+# To add an app: add an [[apps]] block, put its 256x256 PNG in assets/pelican-app-icons/<id>.png
+# and set icon_sha256 to that file's SHA-256 (shasum -a 256).
+
+[launcher]
+id = "pelican-launcher"
+name = "Pelican Launcher"
+repo = "myominnoo/pelican-launcher"
+
+[[apps]]
+id = "pelican-down"
+name = "Pelican Down"
+tagline = "Download manager"
+color = [16, 92, 230]
+ink_light = [16, 80, 200]
+ink_dark = [120, 168, 255]
+repo = "myominnoo/pelican-down"
+kind = "official"
+publisher = "Pelican"
+bundle = "io.github.myominnoo.pelican-down"
+site = "https://myominnoo.github.io/pelican-down/"
+mac_bundle_name = "Pelican Down"
+former_ids = ["pdm"]
+former_names = []
+former_bundles = []
+binary = "pelican-down"
+desktop_categories = ["Network", "FileTransfer"]
+startup_wm_class = "pelican-down"
+icon_url = "https://myominnoo.github.io/pelican-launcher/assets/pelican-down.png"
+icon_sha256 = "83d05ee9132096558ce0212e23991b327783955b4b7e265059f653cfc6ce3bac"
+[apps.details]
+headline = "Every download. Many parts."
+about = "Pelican Down splits each file into parallel parts, picks up where a broken download stopped, takes downloads straight from your browser and saves the videos you have permission to keep.\n\nA native app for Windows, macOS and Linux, built in Rust and free to use."
+platforms = "macOS, Windows, Linux"
+[[apps.details.features]]
+title = "Parallel parts"
+text = "Up to eight connections per file, so big files arrive sooner."
+[[apps.details.features]]
+title = "Resume anything"
+text = "A dropped connection, a closed lid or a restart: downloads carry on where they stopped."
+[[apps.details.features]]
+title = "From your browser"
+text = "The add-on for Chrome, Edge and Brave hands downloads over with their cookies and page."
+[[apps.details.features]]
+title = "Queues and schedules"
+text = "Group downloads, start and stop them at set times, limit speed or daily data."
+
+[[apps]]
+id = "pelican-stats"
+name = "Pelican Stats"
+tagline = "Statistical analysis"
+color = [34, 160, 80]
+ink_light = [24, 128, 60]
+ink_dark = [110, 210, 140]
+repo = "myominnoo/pelican-stats"
+kind = "official"
+publisher = "Pelican"
+bundle = "io.github.myominnoo.pelican-stats"
+mac_bundle_name = "Pelican Stats"
+former_ids = []
+former_names = []
+former_bundles = []
+binary = "pelican-stats"
+desktop_categories = ["Science", "Math"]
+startup_wm_class = "pelican-stats"
+icon_url = "https://myominnoo.github.io/pelican-launcher/assets/pelican-stats.png"
+icon_sha256 = "e565bfefde98367348c5c2756b9d1767aa2d53612b78ea096bc7bd9fce68263d"
+
+[[apps]]
+id = "pelican-field"
+name = "Pelican Field"
+tagline = "Forms and field data collection"
+color = [0, 190, 210]
+ink_light = [0, 128, 145]
+ink_dark = [90, 220, 235]
+repo = "myominnoo/pelican-field"
+kind = "official"
+publisher = "Pelican"
+bundle = "io.github.myominnoo.pelican-field"
+mac_bundle_name = "Pelican Field"
+former_ids = []
+former_names = []
+former_bundles = []
+binary = "pelican-field"
+desktop_categories = ["Office", "Science"]
+startup_wm_class = "pelican-field"
+icon_url = "https://myominnoo.github.io/pelican-launcher/assets/pelican-field.png"
+icon_sha256 = "9f91134aa98765797dbb332ffd8029a1cf329a7358c619712d6f8611024375cd"

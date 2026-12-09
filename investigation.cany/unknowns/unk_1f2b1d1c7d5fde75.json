@@ -1,0 +1,17 @@
+{
+  "id": "unk_1f2b1d1c7d5fde75",
+  "revision": 2,
+  "question": "Which contents of the temporary build are intended to be integrated, and do they replace or merge with existing project files?",
+  "severity": "high",
+  "domain": "source",
+  "status": "resolved",
+  "probes": [
+    "Open the temporary folder and inspect its overview/readme and file summary.",
+    "Compare its top-level structure with the workspace and inspect git status."
+  ],
+  "evidence_for": [
+    "ev_319d56a43ee8e754f6951057961a39c2ec911d02be2b10f6da8e502ef589d7ee"
+  ],
+  "evidence_against": [],
+  "resolution": "A complete rescan of Downloads found no 'Temp build app' folder or replacement source. For this 'check again' turn, no temporary contents can be integrated; the existing workspace is therefore the only buildable app source."
+}
